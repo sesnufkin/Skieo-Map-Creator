@@ -26,7 +26,7 @@ from pathlib import Path
 from . import APP_NAME, VERSION, net, system
 
 log = logging.getLogger(__name__)
-REPO = 'oofbyte/Skieo-Map-Creator'
+REPO = 'sesnufkin/Skieo-Map-Creator'
 API = 'https://api.github.com/repos/%s/releases/' % REPO
 DOWNLOADS = 'https://github.com/%s/releases/download/' % REPO
 PAGE_URL = 'https://github.com/%s/releases/latest' % REPO

@@ -2,6 +2,13 @@
 
 Maps made with an older version show **Rebuild recommended** in My Maps: one click on Rebuild gives them the fixes.
 
+## v1.11.1
+- Unofficial compatibility release maintained by sesnufkin, based on oofbyte’s MIT-licensed Map Creator 1.11.0.
+- Supports the December game map layout, including the changed environment settings and removal of legacy snow shell objects. Unknown map formats still stop with a compatibility error.
+- Legacy raised snow piles are disabled for this layout. Snow appearance and behavior may differ from older generated maps.
+- Windows validation included map generation and packaging with Sugar Mountain elevation data. The user also loaded the map and placed a working chairlift. Performance has not been benchmarked; macOS has not been tested.
+- Downloads and automatic update checks for this fork use sesnufkin/Skieo-Map-Creator. The Windows filename remains SkiEO-Map-Creator.exe.
+
 ## v1.11.0
 - **Lidar terrain outside the US.** Maps outside the US used about 30 m elevation everywhere; now they take each
   country's own open terrain model where there is one, 0.25 to 10 m and bare earth (no forest or buildings in the

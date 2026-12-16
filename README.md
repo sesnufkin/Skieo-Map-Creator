@@ -1,3 +1,5 @@
+**Unofficial compatibility fork maintained by sesnufkin.** Original Map Creator by [oofbyte](https://github.com/oofbyte/Skieo-Map-Creator), distributed under the original MIT license. This fork updates the December game map layout. See the changelog for limitations and testing.
+
 <div align="center">
 
 # Ski-E-O Map Creator
@@ -6,11 +8,11 @@
 Real terrain, a forest that fits the region, and the ski area's real trails and lifts, built and installed in a
 couple of minutes.
 
-[![Download](https://img.shields.io/github/v/release/oofbyte/Skieo-Map-Creator?label=download&color=2e7d32)](https://github.com/oofbyte/Skieo-Map-Creator/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/oofbyte/Skieo-Map-Creator/total?color=1565c0)](https://github.com/oofbyte/Skieo-Map-Creator/releases)
+[![Download](https://img.shields.io/github/v/release/sesnufkin/Skieo-Map-Creator?label=download&color=2e7d32)](https://github.com/sesnufkin/Skieo-Map-Creator/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/sesnufkin/Skieo-Map-Creator/total?color=1565c0)](https://github.com/sesnufkin/Skieo-Map-Creator/releases)
 [![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4)](#download-and-play)
 [![macOS, Apple silicon](https://img.shields.io/badge/macOS-Apple%20silicon-555)](#download-and-play)
-[![MIT license](https://img.shields.io/github/license/oofbyte/Skieo-Map-Creator?color=555)](LICENSE)
+[![MIT license](https://img.shields.io/github/license/sesnufkin/Skieo-Map-Creator?color=555)](LICENSE)
 
 <img src="docs/images/whistler-skimap.jpg" alt="Whistler Blackcomb's real trails and lifts in the game's Ski Map" width="100%">
 
@@ -68,7 +70,7 @@ Fan-made; not affiliated with or endorsed by the developers of Ski-E-O!.
 
 ## Download and play
 
-1. Download it from [Releases](https://github.com/oofbyte/Skieo-Map-Creator/releases/latest):
+1. Download it from [Releases](https://github.com/sesnufkin/Skieo-Map-Creator/releases/latest):
    - **Windows:** **SkiEO-Map-Creator.exe**. It's one file, no install. Windows may warn because the exe isn't
      code-signed: click **More info**, then **Run anyway**.
    - **macOS:** **SkiEO-Map-Creator-macOS.zip**. Unzip it and move **SkiEO Map Creator.app** to Applications. The app
@@ -141,7 +143,7 @@ sources change later; to get a finer model for a map made before, create it agai
   the limit inside the game's exe, which stops the native helpers of Z's Mod Loader; 1.10 puts the game's own value
   back.)
 - **Anything else:** press **Copy diagnostics** at the bottom of the Map Creator and paste it into an
-  [issue](https://github.com/oofbyte/Skieo-Map-Creator/issues). The log is
+  [issue](https://github.com/sesnufkin/Skieo-Map-Creator/issues). The log is
   `%LOCALAPPDATA%\SkiEO Map Creator\logs\creator.log` on Windows,
   `~/Library/Application Support/SkiEO Map Creator/logs/creator.log` on macOS.
 
@@ -162,7 +164,7 @@ built or uploaded by hand. Three ways to check one:
 1. **SHA-256**: compare with the hash on the release page and in its `SHA256SUMS.txt`:
    `certutil -hashfile SkiEO-Map-Creator.exe SHA256` (Windows) or `shasum -a 256 SkiEO-Map-Creator-macOS.zip` (macOS)
 2. **Build attestation** (signed proof of which workflow run and commit built it), with the
-   [GitHub CLI](https://cli.github.com): `gh attestation verify SkiEO-Map-Creator.exe --repo oofbyte/Skieo-Map-Creator`
+   [GitHub CLI](https://cli.github.com): `gh attestation verify SkiEO-Map-Creator.exe --repo sesnufkin/Skieo-Map-Creator`
    (the same for `SkiEO-Map-Creator-macOS.zip`)
 3. **Compare with the source yourself**: check out the release tag, then
    ```
