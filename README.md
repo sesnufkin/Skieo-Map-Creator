@@ -87,13 +87,6 @@ an internet connection. No game files are included: the Map Creator reads what i
 game. What changed in each version:
 [CHANGELOG.md](CHANGELOG.md).
 
-## Mods
-
-Mods for Ski-E-O, the cheat menu, Anarchy, Speed Control, the Doppelmayr R2 lifts and Alpine Buildings among them, are
-installed with [Z's Mod Loader](https://mods.bigz.studio), not the Map Creator. Its installer won't install over the
-UE4SS the Map Creator's old Mod Library (versions 1.2 to 1.8) put into the game, so the first time it finds the game
-closed, version 1.9 takes out what that library installed: its UE4SS (unless other mods use it), its mods, its lift and
-building packs and its merged build menu. Your maps stay.
 
 ## Elevation data
 
